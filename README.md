@@ -8,6 +8,8 @@ your own projects. No one can see anyone else's projects.
 It's built with [Next.js](https://nextjs.org) and [Supabase](https://supabase.com),
 and is meant to run on [Vercel](https://vercel.com).
 
+**Live demo:** https://yuno-juno-test.vercel.app
+
 What it includes:
 
 - A public sign-in page (`/login`) where you enter your email to get a magic link.
